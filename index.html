@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Home - Amirul Hasyim</title>
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: linear-gradient(to bottom, #D9F0F0, #F5F5F5);
+      margin: 0;
+      padding: 0;
+      color: #333;
+    }
+
+    nav {
+      display: flex;
+      flex-direction: column;
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 220px;
+      height: 100vh;
+      background-color: #014D4D;
+      padding: 20px;
+      gap: 15px;
+    }
+
+    nav a {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 12px 15px;
+      background-color: #ffffff33;
+      border-radius: 12px;
+      color: white;
+      font-weight: 600;
+      text-decoration: none;
+      font-size: 18px;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      background-color: #B66E41;
+      color: #014D4D;
+      transform: translateX(3px);
+    }
+
+    .container {
+      margin-left: 240px;
+      padding: 40px 20px;
+      text-align: center;
+    }
+
+    h1 {
+      color: #014D4D;
+      margin-bottom: 10px;
+    }
+
+    /* PROFILE IMAGE */
+    .profile-img {
+      width: 220px;
+      border-radius: 15px;
+      box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+      margin: 20px 0;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .profile-img:hover {
+      transform: scale(1.05);
+      box-shadow: 0 6px 20px #B66E41;
+    }
+
+    table {
+      margin: 20px auto;
+      border-collapse: collapse;
+      width: 70%;
+      max-width: 600px;
+    }
+
+    table th, table td {
+      padding: 12px 15px;
+      text-align: left;
+    }
+
+    table th {
+      background-color: #014D4D;
+      color: white;
+    }
+
+    table tr:nth-child(even) {
+      background-color: #CDEDED;
+    }
+
+    p.bio {
+      max-width: 800px;
+      margin: 30px auto;
+      font-size: 18px;
+      line-height: 1.6;
+    }
+
+    /* 🔥 LIGHTBOX */
+    .lightbox {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(0,0,0,0.85);
+      justify-content: center;
+      align-items: center;
+      z-index: 9999;
+    }
+
+    .lightbox img {
+      max-width: 90%;
+      max-height: 85%;
+      border-radius: 15px;
+    }
+
+    .close {
+      position: absolute;
+      top: 20px;
+      right: 30px;
+      font-size: 40px;
+      color: white;
+      cursor: pointer;
+      font-weight: bold;
+    }
+  </style>
+</head>
+
+<body>
+
+<nav>
+  <a href="index.html">🏠 Home</a>
+  <a href="gallery.html">🖼️ Gallery</a>
+  <a href="achievement.html">🏆 Achievement</a>
+  <a href="education.html">🎓 Education</a>
+  <a href="contact.html">📞 Contact</a>
+</nav>
+
+<div class="container">
+  <h1> This is Amirul Hasyim</h1>
+
+  <!-- ✅ CLICK IMAGE (NO NEW TAB) -->
+  <img src="mirul formal.jpg" class="profile-img" onclick="openLightbox(this.src)">
+
+  <table>
+    <tr><th>Name</th><td>Amirul Hasyim</td></tr>
+    <tr><th>Age</th><td>21</td></tr>
+    <tr><th>Birthdate</th><td>11/04/2004</td></tr>
+    <tr><th>Hobby</th><td>Mobile Legends, Anime, Badminton, Futsal, Snooker</td></tr>
+  </table>
+
+  <p class="bio">
+    Amirul Hasyim is an ex-Information Management student who completed his diploma and is now continuing his studies in Information System Management in UiTM Puncak Perdana, currently in Semester 4.
+    He enjoy learning how to efficiently organize and manage computer systems, networks, and information flows.
+  </p>
+ <p>On this website, you can explore about Amirul achievements, gallery, education, and ways to contact him.</p>
+</div>
+</div>
+
+<!-- 🔥 LIGHTBOX -->
+<div class="lightbox" id="lightbox" onclick="closeLightbox()">
+  <span c
+
+<!-- FOOTER -->
+<footer style="
+    margin-left: 240px; 
+    background-color: #014D4D; 
+    color: #a8e6cf; 
+    text-align: center; 
+    padding: 15px 20px; 
+    position: relative;
+    bottom: 0;
+    font-size: 14px;
+">
+  ©2025 This website is created to fulfill the requirement of IMD318 individual assignment.
+</footer>
+
+</body>
+</html>
+
+

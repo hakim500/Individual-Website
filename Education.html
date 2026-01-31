@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Education - Amirul Hasyim</title>
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: linear-gradient(to bottom, #D9F0F0, #F5F5F5);
+      margin: 0;
+      padding: 0;
+      color: #333;
+    }
+
+    /* SIDEBAR */
+    nav {
+      display: flex;
+      flex-direction: column;
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 220px;
+      height: 100vh;
+      background-color: #014D4D;
+      padding: 20px;
+      gap: 15px;
+    }
+
+    nav a {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 12px 15px;
+      background-color: #ffffff33;
+      border-radius: 12px;
+      color: white;
+      font-weight: 600;
+      text-decoration: none;
+      font-size: 18px;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      background-color: #B66E41;
+      color: #014D4D;
+      transform: translateX(3px);
+    }
+
+    /* MAIN */
+    .container {
+      margin-left: 240px;
+      padding: 40px 20px;
+      text-align: center;
+      overflow-x: auto; /* ✅ safety for one-line text */
+    }
+
+    h1 {
+      color: #014D4D;
+      margin-bottom: 30px;
+    }
+
+    /* 🌟 PREMIUM TABLE */
+    table {
+      margin: 30px auto;
+      border-collapse: collapse;
+      width: 75%;
+      max-width: 750px;
+      background-color: #ffffff;
+      border-radius: 15px;
+      overflow: hidden;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.25);
+    }
+
+    table th {
+      background-color: #2F3E46;
+      color: white;
+      padding: 14px;
+      text-align: left;
+      white-space: nowrap; /* ✅ keep header in one line */
+    }
+
+    table td {
+      padding: 14px;
+      background-color: #EAF4F4;
+      color: #333;
+      white-space: nowrap; /* ✅ keep content in one line */
+    }
+
+    table tr:nth-child(even) td {
+      background-color: #DCEFEF;
+    }
+
+    table tr:hover td {
+      background-color: #B66E41;
+      color: white;
+      transition: 0.3s;
+    }
+  </style>
+</head>
+
+<body>
+
+<nav>
+  <a href="index.html">🏠 Home</a>
+  <a href="gallery.html">🖼️ Gallery</a>
+  <a href="achievement.html">🏆 Achievement</a>
+  <a href="education.html">🎓 Education</a>
+  <a href="contact.html">📞 Contact</a>
+</nav>
+
+<div class="container">
+  <h1>Education</h1>
+
+  <table>
+    <tr>
+      <th>Level</th>
+      <th>Education</th>
+      <th>Year</th>
+    </tr>
+    <tr>
+      <td>Primary 6</td>
+      <td>UPSR</td>
+      <td>2016</td>
+    </tr>
+    <tr>
+      <td>Form 3</td>
+      <td>PT3</td>
+      <td>2019</td>
+    </tr>
+    <tr>
+      <td>Form 5</td>
+      <td>Sijil Pelajaran Malaysia (SPM)</td>
+      <td>2021</td>
+    </tr>
+    <tr>
+      <td>Diploma</td>
+      <td>Information Management</td>
+      <td>2022</td>
+    </tr>
+    <tr>
+      <td>Degree</td>
+      <td>Information System Management, UiTM Puncak Perdana</td>
+      <td>2025 (Semester 4)</td>
+    </tr>
+  </table>
+</div>
+
+<!-- FOOTER -->
+<footer style="
+    margin-left: 240px; 
+    background-color: #014D4D; 
+    color: #a8e6cf; 
+    text-align: center; 
+    padding: 15px 20px; 
+    position: relative;
+    bottom: 0;
+    font-size: 14px;
+">
+  ©2025 This website is created to fulfill the requirement of IMD318 individual assignment.
+</footer>
+
+
+</body>
+</html>
+
